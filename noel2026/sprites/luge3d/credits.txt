@@ -1,0 +1,13 @@
+Modèles Sketchfab (14 novembre 2026), tous CC-BY-4.0, textures ramenées à 512 px :
+luge.glb : « Sled » de Javier Sierra (luge blanche, teinte par pilote) - https://sketchfab.com/3d-models/ac238b5ceb8b424d830040dc5cd54f44
+maison-1.glb : « Small Low Poly House » de MrAeterna - https://sketchfab.com/3d-models/b3a6cff40d02411e8cf35ca18eb14f02
+maison-2.glb : « Low Poly House » de Billy Jackman - https://sketchfab.com/3d-models/cf8fbe09769943539f81460bcbf80085
+maison-3.glb : « Stylizes Low-Poly House » de rzgryl33 - https://sketchfab.com/3d-models/a13457f6937a4616a22d121e8140f8e8
+maison-4.glb : « Rouen House 1 [France] » de Lost Gecko - https://sketchfab.com/3d-models/1ee24f4b5efa46dfbb1ec6240f51b168
+sapin.glb : « Low-Poly Snow-Covered Pine Tree » de Msls - https://sketchfab.com/3d-models/b3ff9b8874304c35a54de99a1c55f271
+lampadaire.glb : « Low-Poly Lamp Post » de Memorie - https://sketchfab.com/3d-models/c466684e819a4428b6d8ed50537615e4
+tombes.glb : « Gravestones Stylized » de Edmund 3D - https://sketchfab.com/3d-models/bae600c13a4c4ec3bc240322af49d949
+bonhomme.glb : « Low Poly Snowman » de PaulaHumanesDonoso - https://sketchfab.com/3d-models/3004f58fc16f4c818a4edc915aeed430
+cathedrale.glb : « Low Poly Medieval Gothic Church » de AlexFerrart3D - https://sketchfab.com/3d-models/b5eaf6f238b1490a80c682ed238a7230
+voiture.glb : « Peugeot 206 low poly » de Ed - https://sketchfab.com/3d-models/242e861b687c437eb84f9c240185ce2a
+mamie-207-3d.glb : « Peugeot 207 » de シRuletăシ, CC-BY-4.0, repeinte en bleu marine - https://sketchfab.com/3d-models/3d849c22f2914013a183484a57fa71ba

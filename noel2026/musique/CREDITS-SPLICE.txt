@@ -1,0 +1,33 @@
+Santa Gitan Simulator : musiques tirées de Splice (https://splice.com), prises le 20 novembre 2026 sur le compte d'Awen Vannier.
+Splice : sons libres de droits pour les abonnés (licence Splice Sounds). Boucles gardées à l'échantillon près, mises à niveau, encodées en FLAC.
+Certaines ont une batterie Splice ajoutée au même tempo, calée sur les mesures, 3,5 à 4 dB sous la musique (docs/outils/ajouter-batterie.py).
+Format : musique du jeu  <-  fichier Splice d'origine  [pack]  (+ batterie)
+
+adresse.flac           <-  FNF_EBA_120_song_starter_level_theme_tropical_adventure.wav  [8-bit Arcade]
+bascule.flac           <-  RU_OW_120_Loop_Funky_Beat_Full.wav  [Open Worlds: Music For Games]
+blocs.flac             <-  RU_OW_100_Loop_Mining_Cab_Beat.wav  [Open Worlds: Music For Games]
+carte.flac             <-  KMRBI_JN_90_songstarter_tundra_Em.wav  [Jazz Noir]
+cave.flac              <-  RU_OW_70_Loop_Mysterious_Cave.wav  [Open Worlds: Music For Games]
+ciel.flac              <-  AU_FS_110_songstarter_loop_movie_trailer_D#min.wav  [Four Seasons By Saffeh]  + batterie : nw_cin_110_drum_loop_battle_taiko.wav [Cinetronica]
+combat.flac            <-  FNF_EBA_120_song_starters_level_theme_street_action_fighter_bros.wav  [8-bit Arcade]
+combat-final-1.flac    <-  BPM140_Dm_Dramatic_Full_Mix.wav  [Symphonica - Orchestral Cinematics]  + batterie : KSHMR_sok5_140_drum_orchestral_heroic_motion.wav [Sounds of KSHMR Vol 5]
+combat-final-2.flac    <-  PL_SYM_120_Full_Mix_String_and_Piano_Loop_Fatal_Am.wav  [Symphonica 2: Emotional Strings + Pianos]  + batterie : KSHMR_sok5_120_drum_orchestral_cataclysm.wav [Sounds of KSHMR Vol 5]
+course.flac            <-  OSS_T8_156_songstarter_too_cool_for_school_80s_rnb_funk_pop_Cmin.wav  [The 80's]  + batterie : TS_SF_156_drum_train_funky.wav [Steve Ferrone: Nashville Drums]
+defaite.flac           <-  ESM_Game_Over_6_Retro_Sound_FX_Arcade_Casino_Kids_Mobile_App.wav  [Advanced Game Sounds (Epic Stock Media)]
+dialogue.flac          <-  KMRBI_JN_66_songstarter_onemoment_Abm.wav  [Jazz Noir]
+enquete.flac           <-  KMRBI_JN_65_songstarter_detective_Gbm.wav  [Jazz Noir]
+envol.flac             <-  PL_SYM_140_Full_Mix_String_and_Piano_Loop_Hysteria_Cm.wav  [Symphonica 2: Emotional Strings + Pianos]  + batterie : KSHMR_sok5_140_drum_orchestral_the_chase.wav [Sounds of KSHMR Vol 5]
+nuit.flac              <-  ESM_Vibrant_Game_The_Building_Is_Growing_Loop_1_Arcade_Cartoon_Quirky_Comedy_Comedic_Kid_Childish_Fun_Bouncy.wav  [Vibrant Game (Epic Stock Media)]  + batterie : KSHMR_sok5_96_snare_marching_regiment.wav [Sounds of KSHMR Vol 5]
+ouverture.flac         <-  enchaînement : SM_TRTNL2_134_orchestral_jupiter_Cmaj + BPM65_Am_Magnificent_Full_Mix + BPM65_Gm_Uplifting_Full_Mix  [Splice, Symphonica]
+quiz.flac              <-  SIG_IH_140_music_loop_full_jazz_ensemble_quartz_Dmin.wav  [In Harmony]
+reflexion.flac         <-  KMRBI_JN_62_songstarter_blacksea_Dm.wav  [Jazz Noir]
+revelation.flac        <-  nw_ds_90_melodic_stack_revealing_swirling_D.wav  [Driftscape]
+ring.flac              <-  01_Called_Out_Full_Mix.wav  [Trailer Guitars 2]
+satan.flac             <-  SO_NC_87_songstarter_apocalisse_strings_horror_Bbmin.wav  [Nocturne: Shattered Symphonies]
+souvenir.flac          <-  PL_SYM_65_Full_Mix_String_and_Piano_Loop_Affection_D.wav  [Symphonica 2: Emotional Strings + Pianos]
+titre.flac             <-  VOX_TORI_LETZLER_90_songstarter_vikings_song_Dmin.wav  [TORI LETZLER: Cinematic Vocals]
+victoire.flac          <-  FF_CRT_flute_riff_fanfare_chorus_Amaj.wav  [Cartoon Sound FX]
+generique.flac         <-  composée pour le jeu avec ElevenLabs Music v2.5 (via Higgsfield, 20 novembre 2026) : générique de space opera, cuivres héroïques, si bémol majeur. Ce n'est pas un son Splice.
+impots.flac            <-  KMRBI_JN_141_songstarter_stepsahead_Cm.wav  [Jazz Noir]
+flipper.flac           <-  FNF_EBA_69_song_starter_level_theme_spin_F.wav  [8-bit Arcade]  (21 novembre 2026, le flipper de Rudolph : « musique arcade » ; crédits 87 -> 86)
+gitanbros.flac         <-  FNF_EBA_90_song_starter_level_theme_becoming_heroic_A.wav  [8-bit Arcade]  (21 novembre 2026, Super Gitan Bros : « plus arcade » ; crédits 86 -> 85)

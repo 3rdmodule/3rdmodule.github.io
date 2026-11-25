@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /noel2026/
 Sitemap: https://3rdmodule.com/sitemap.xml

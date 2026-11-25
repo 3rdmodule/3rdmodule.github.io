@@ -1,0 +1,13 @@
+souris.glb : « Mouse » de Christian Gentry, CC-BY-4.0
+https://sketchfab.com/3d-models/mouse-0af38fa8948a4df0ba7a7939c31eb204
+(textures ramenées à 512 px)
+bouteille-1, -2, -3.glb : extraites de « Wine Objects » de Paul (@nathan.d1563), CC-BY-4.0
+https://sketchfab.com/3d-models/wine-objects-51afc2f857cb41b3b93b2f43835d2ba8
+plateau-fromages.glb : « Cheese Board » de Camay, CC-BY-4.0
+https://sketchfab.com/3d-models/cheese-board-eea4e410e32f4d1d87149a613ff3ee32
+seau.glb : « Ice Bucket » de Saandy, CC-BY-4.0
+https://sketchfab.com/3d-models/ice-bucket-66fd712372f14a8f8d83d4d1e4ff6dce
+(textures ramenées à 512 px)
+table.glb : « Wooden Table (game ready asset) » de Aparicio Silva 3D, CC-BY-4.0
+https://sketchfab.com/3d-models/wooden-table-game-ready-asset-4618e56258e54e259a617f38be5b094a
+(textures ramenées à 512 px)

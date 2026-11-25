@@ -1,0 +1,5340 @@
+{
+ "version": 10,
+ "ancre": "bas-centre : dessiner a (x - 64, y - 128) pour poser le personnage au sol en (x, y)",
+ "rendu": {
+  "lissage": false,
+  "zoom": "entier uniquement (x2, x3, x4)",
+  "alpha": "binaire"
+ },
+ "marche": {
+  "ordre": [
+   0,
+   1,
+   0,
+   2
+  ],
+  "ms_par_frame": 150,
+  "arret": "frame 0 de la derniere direction"
+ },
+ "atlas_carte": {
+  "fichier": "sprites/atlas-carte.png",
+  "cellule": [
+   128,
+   128
+  ],
+  "colonnes": 12,
+  "lignes": 25,
+  "ordre_colonnes": [
+   "face-0",
+   "face-1",
+   "face-2",
+   "dos-0",
+   "dos-1",
+   "dos-2",
+   "profil-0",
+   "profil-1",
+   "profil-2",
+   "profil-inverse-0",
+   "profil-inverse-1",
+   "profil-inverse-2"
+  ]
+ },
+ "personnages": {
+  "pere-noel-gitan": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 95,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/pere-noel-gitan-face-0.png",
+       "boite": [
+        39,
+        33,
+        89,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 0,
+        "x": 0,
+        "y": 0
+       }
+      },
+      {
+       "fichier": "sprites/carte/pere-noel-gitan-face-1.png",
+       "boite": [
+        40,
+        31,
+        90,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 0,
+        "x": 128,
+        "y": 0
+       }
+      },
+      {
+       "fichier": "sprites/carte/pere-noel-gitan-face-2.png",
+       "boite": [
+        40,
+        31,
+        90,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 0,
+        "x": 256,
+        "y": 0
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/pere-noel-gitan-dos-0.png",
+       "boite": [
+        40,
+        32,
+        88,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 0,
+        "x": 384,
+        "y": 0
+       }
+      },
+      {
+       "fichier": "sprites/carte/pere-noel-gitan-dos-1.png",
+       "boite": [
+        40,
+        30,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 0,
+        "x": 512,
+        "y": 0
+       }
+      },
+      {
+       "fichier": "sprites/carte/pere-noel-gitan-dos-2.png",
+       "boite": [
+        40,
+        30,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 0,
+        "x": 640,
+        "y": 0
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/pere-noel-gitan-profil-0.png",
+       "boite": [
+        36,
+        32,
+        93,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 0,
+        "x": 768,
+        "y": 0
+       }
+      },
+      {
+       "fichier": "sprites/carte/pere-noel-gitan-profil-1.png",
+       "boite": [
+        36,
+        30,
+        93,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 0,
+        "x": 896,
+        "y": 0
+       }
+      },
+      {
+       "fichier": "sprites/carte/pere-noel-gitan-profil-2.png",
+       "boite": [
+        36,
+        30,
+        93,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 0,
+        "x": 1024,
+        "y": 0
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/pere-noel-gitan-profil-inverse-0.png",
+       "boite": [
+        35,
+        32,
+        92,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 0,
+        "x": 1152,
+        "y": 0
+       }
+      },
+      {
+       "fichier": "sprites/carte/pere-noel-gitan-profil-inverse-1.png",
+       "boite": [
+        35,
+        30,
+        92,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 0,
+        "x": 1280,
+        "y": 0
+       }
+      },
+      {
+       "fichier": "sprites/carte/pere-noel-gitan-profil-inverse-2.png",
+       "boite": [
+        35,
+        30,
+        92,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 0,
+        "x": 1408,
+        "y": 0
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/pere-noel-gitan-pose-0.png",
+     "sprites/combat/pere-noel-gitan-pose-1.png",
+     "sprites/combat/pere-noel-gitan-pose-2.png"
+    ]
+   }
+  },
+  "achille": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 94,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/achille-face-0.png",
+       "boite": [
+        39,
+        34,
+        89,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 1,
+        "x": 0,
+        "y": 128
+       }
+      },
+      {
+       "fichier": "sprites/carte/achille-face-1.png",
+       "boite": [
+        39,
+        32,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 1,
+        "x": 128,
+        "y": 128
+       }
+      },
+      {
+       "fichier": "sprites/carte/achille-face-2.png",
+       "boite": [
+        39,
+        32,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 1,
+        "x": 256,
+        "y": 128
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/achille-dos-0.png",
+       "boite": [
+        39,
+        34,
+        89,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 1,
+        "x": 384,
+        "y": 128
+       }
+      },
+      {
+       "fichier": "sprites/carte/achille-dos-1.png",
+       "boite": [
+        39,
+        30,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 1,
+        "x": 512,
+        "y": 128
+       }
+      },
+      {
+       "fichier": "sprites/carte/achille-dos-2.png",
+       "boite": [
+        39,
+        32,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 1,
+        "x": 640,
+        "y": 128
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/achille-profil-0.png",
+       "boite": [
+        39,
+        34,
+        89,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 1,
+        "x": 768,
+        "y": 128
+       }
+      },
+      {
+       "fichier": "sprites/carte/achille-profil-1.png",
+       "boite": [
+        39,
+        32,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 1,
+        "x": 896,
+        "y": 128
+       }
+      },
+      {
+       "fichier": "sprites/carte/achille-profil-2.png",
+       "boite": [
+        39,
+        32,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 1,
+        "x": 1024,
+        "y": 128
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/achille-profil-inverse-0.png",
+       "boite": [
+        39,
+        34,
+        89,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 1,
+        "x": 1152,
+        "y": 128
+       }
+      },
+      {
+       "fichier": "sprites/carte/achille-profil-inverse-1.png",
+       "boite": [
+        39,
+        32,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 1,
+        "x": 1280,
+        "y": 128
+       }
+      },
+      {
+       "fichier": "sprites/carte/achille-profil-inverse-2.png",
+       "boite": [
+        39,
+        32,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 1,
+        "x": 1408,
+        "y": 128
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/achille-pose-0.png",
+     "sprites/combat/achille-pose-1.png",
+     "sprites/combat/achille-pose-2.png"
+    ]
+   }
+  },
+  "awen": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 93,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/awen-face-0.png",
+       "boite": [
+        41,
+        35,
+        87,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 2,
+        "x": 0,
+        "y": 256
+       }
+      },
+      {
+       "fichier": "sprites/carte/awen-face-1.png",
+       "boite": [
+        40,
+        33,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 2,
+        "x": 128,
+        "y": 256
+       }
+      },
+      {
+       "fichier": "sprites/carte/awen-face-2.png",
+       "boite": [
+        38,
+        33,
+        90,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 2,
+        "x": 256,
+        "y": 256
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/awen-dos-0.png",
+       "boite": [
+        40,
+        32,
+        89,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 2,
+        "x": 384,
+        "y": 256
+       }
+      },
+      {
+       "fichier": "sprites/carte/awen-dos-1.png",
+       "boite": [
+        38,
+        30,
+        90,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 2,
+        "x": 512,
+        "y": 256
+       }
+      },
+      {
+       "fichier": "sprites/carte/awen-dos-2.png",
+       "boite": [
+        38,
+        30,
+        90,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 2,
+        "x": 640,
+        "y": 256
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/awen-profil-0.png",
+       "boite": [
+        42,
+        32,
+        86,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 2,
+        "x": 768,
+        "y": 256
+       }
+      },
+      {
+       "fichier": "sprites/carte/awen-profil-1.png",
+       "boite": [
+        42,
+        30,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 2,
+        "x": 896,
+        "y": 256
+       }
+      },
+      {
+       "fichier": "sprites/carte/awen-profil-2.png",
+       "boite": [
+        42,
+        30,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 2,
+        "x": 1024,
+        "y": 256
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/awen-profil-inverse-0.png",
+       "boite": [
+        42,
+        32,
+        86,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 2,
+        "x": 1152,
+        "y": 256
+       }
+      },
+      {
+       "fichier": "sprites/carte/awen-profil-inverse-1.png",
+       "boite": [
+        39,
+        30,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 2,
+        "x": 1280,
+        "y": 256
+       }
+      },
+      {
+       "fichier": "sprites/carte/awen-profil-inverse-2.png",
+       "boite": [
+        40,
+        30,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 2,
+        "x": 1408,
+        "y": 256
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/awen-pose-0.png",
+     "sprites/combat/awen-pose-1.png",
+     "sprites/combat/awen-pose-2.png"
+    ]
+   }
+  },
+  "mamie-annick": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 87,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/mamie-annick-face-0.png",
+       "boite": [
+        45,
+        41,
+        84,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 3,
+        "x": 0,
+        "y": 384
+       }
+      },
+      {
+       "fichier": "sprites/carte/mamie-annick-face-1.png",
+       "boite": [
+        44,
+        39,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 3,
+        "x": 128,
+        "y": 384
+       }
+      },
+      {
+       "fichier": "sprites/carte/mamie-annick-face-2.png",
+       "boite": [
+        44,
+        39,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 3,
+        "x": 256,
+        "y": 384
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/mamie-annick-dos-0.png",
+       "boite": [
+        45,
+        39,
+        84,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 3,
+        "x": 384,
+        "y": 384
+       }
+      },
+      {
+       "fichier": "sprites/carte/mamie-annick-dos-1.png",
+       "boite": [
+        44,
+        37,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 3,
+        "x": 512,
+        "y": 384
+       }
+      },
+      {
+       "fichier": "sprites/carte/mamie-annick-dos-2.png",
+       "boite": [
+        43,
+        37,
+        85,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 3,
+        "x": 640,
+        "y": 384
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/mamie-annick-profil-0.png",
+       "boite": [
+        49,
+        38,
+        79,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 3,
+        "x": 768,
+        "y": 384
+       }
+      },
+      {
+       "fichier": "sprites/carte/mamie-annick-profil-1.png",
+       "boite": [
+        46,
+        36,
+        85,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 3,
+        "x": 896,
+        "y": 384
+       }
+      },
+      {
+       "fichier": "sprites/carte/mamie-annick-profil-2.png",
+       "boite": [
+        42,
+        36,
+        85,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 3,
+        "x": 1024,
+        "y": 384
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/mamie-annick-profil-inverse-0.png",
+       "boite": [
+        49,
+        38,
+        79,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 3,
+        "x": 1152,
+        "y": 384
+       }
+      },
+      {
+       "fichier": "sprites/carte/mamie-annick-profil-inverse-1.png",
+       "boite": [
+        43,
+        36,
+        82,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 3,
+        "x": 1280,
+        "y": 384
+       }
+      },
+      {
+       "fichier": "sprites/carte/mamie-annick-profil-inverse-2.png",
+       "boite": [
+        43,
+        36,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 3,
+        "x": 1408,
+        "y": 384
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/mamie-annick-pose-0.png",
+     "sprites/combat/mamie-annick-pose-1.png",
+     "sprites/combat/mamie-annick-pose-2.png"
+    ]
+   }
+  },
+  "helene": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 90,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/helene-face-0.png",
+       "boite": [
+        41,
+        38,
+        89,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 4,
+        "x": 0,
+        "y": 512
+       }
+      },
+      {
+       "fichier": "sprites/carte/helene-face-1.png",
+       "boite": [
+        40,
+        39,
+        91,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 4,
+        "x": 128,
+        "y": 512
+       }
+      },
+      {
+       "fichier": "sprites/carte/helene-face-2.png",
+       "boite": [
+        36,
+        36,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 4,
+        "x": 256,
+        "y": 512
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/helene-dos-0.png",
+       "boite": [
+        40,
+        36,
+        88,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 4,
+        "x": 384,
+        "y": 512
+       }
+      },
+      {
+       "fichier": "sprites/carte/helene-dos-1.png",
+       "boite": [
+        38,
+        34,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 4,
+        "x": 512,
+        "y": 512
+       }
+      },
+      {
+       "fichier": "sprites/carte/helene-dos-2.png",
+       "boite": [
+        39,
+        34,
+        90,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 4,
+        "x": 640,
+        "y": 512
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/helene-profil-0.png",
+       "boite": [
+        44,
+        36,
+        85,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 4,
+        "x": 768,
+        "y": 512
+       }
+      },
+      {
+       "fichier": "sprites/carte/helene-profil-1.png",
+       "boite": [
+        44,
+        34,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 4,
+        "x": 896,
+        "y": 512
+       }
+      },
+      {
+       "fichier": "sprites/carte/helene-profil-2.png",
+       "boite": [
+        44,
+        34,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 4,
+        "x": 1024,
+        "y": 512
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/helene-profil-inverse-0.png",
+       "boite": [
+        43,
+        36,
+        84,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 4,
+        "x": 1152,
+        "y": 512
+       }
+      },
+      {
+       "fichier": "sprites/carte/helene-profil-inverse-1.png",
+       "boite": [
+        41,
+        34,
+        84,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 4,
+        "x": 1280,
+        "y": 512
+       }
+      },
+      {
+       "fichier": "sprites/carte/helene-profil-inverse-2.png",
+       "boite": [
+        42,
+        34,
+        84,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 4,
+        "x": 1408,
+        "y": 512
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/helene-pose-0.png",
+     "sprites/combat/helene-pose-1.png",
+     "sprites/combat/helene-pose-2.png"
+    ]
+   }
+  },
+  "kentigern": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 92,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/kentigern-face-0.png",
+       "boite": [
+        41,
+        36,
+        88,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 5,
+        "x": 0,
+        "y": 640
+       }
+      },
+      {
+       "fichier": "sprites/carte/kentigern-face-1.png",
+       "boite": [
+        42,
+        34,
+        90,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 5,
+        "x": 128,
+        "y": 640
+       }
+      },
+      {
+       "fichier": "sprites/carte/kentigern-face-2.png",
+       "boite": [
+        41,
+        34,
+        91,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 5,
+        "x": 256,
+        "y": 640
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/kentigern-dos-0.png",
+       "boite": [
+        40,
+        32,
+        87,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 5,
+        "x": 384,
+        "y": 640
+       }
+      },
+      {
+       "fichier": "sprites/carte/kentigern-dos-1.png",
+       "boite": [
+        38,
+        30,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 5,
+        "x": 512,
+        "y": 640
+       }
+      },
+      {
+       "fichier": "sprites/carte/kentigern-dos-2.png",
+       "boite": [
+        37,
+        30,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 5,
+        "x": 640,
+        "y": 640
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/kentigern-profil-0.png",
+       "boite": [
+        39,
+        33,
+        89,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 5,
+        "x": 768,
+        "y": 640
+       }
+      },
+      {
+       "fichier": "sprites/carte/kentigern-profil-1.png",
+       "boite": [
+        40,
+        31,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 5,
+        "x": 896,
+        "y": 640
+       }
+      },
+      {
+       "fichier": "sprites/carte/kentigern-profil-2.png",
+       "boite": [
+        40,
+        31,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 5,
+        "x": 1024,
+        "y": 640
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/kentigern-profil-inverse-0.png",
+       "boite": [
+        39,
+        33,
+        89,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 5,
+        "x": 1152,
+        "y": 640
+       }
+      },
+      {
+       "fichier": "sprites/carte/kentigern-profil-inverse-1.png",
+       "boite": [
+        41,
+        31,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 5,
+        "x": 1280,
+        "y": 640
+       }
+      },
+      {
+       "fichier": "sprites/carte/kentigern-profil-inverse-2.png",
+       "boite": [
+        41,
+        31,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 5,
+        "x": 1408,
+        "y": 640
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/kentigern-pose-0.png",
+     "sprites/combat/kentigern-pose-1.png",
+     "sprites/combat/kentigern-pose-2.png"
+    ]
+   }
+  },
+  "robin": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 95,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/robin-face-0.png",
+       "boite": [
+        44,
+        33,
+        84,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 6,
+        "x": 0,
+        "y": 768
+       }
+      },
+      {
+       "fichier": "sprites/carte/robin-face-1.png",
+       "boite": [
+        43,
+        31,
+        85,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 6,
+        "x": 128,
+        "y": 768
+       }
+      },
+      {
+       "fichier": "sprites/carte/robin-face-2.png",
+       "boite": [
+        42,
+        34,
+        85,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 6,
+        "x": 256,
+        "y": 768
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/robin-dos-0.png",
+       "boite": [
+        43,
+        32,
+        83,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 6,
+        "x": 384,
+        "y": 768
+       }
+      },
+      {
+       "fichier": "sprites/carte/robin-dos-1.png",
+       "boite": [
+        43,
+        30,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 6,
+        "x": 512,
+        "y": 768
+       }
+      },
+      {
+       "fichier": "sprites/carte/robin-dos-2.png",
+       "boite": [
+        45,
+        30,
+        85,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 6,
+        "x": 640,
+        "y": 768
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/robin-profil-0.png",
+       "boite": [
+        46,
+        33,
+        82,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 6,
+        "x": 768,
+        "y": 768
+       }
+      },
+      {
+       "fichier": "sprites/carte/robin-profil-1.png",
+       "boite": [
+        44,
+        31,
+        83,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 6,
+        "x": 896,
+        "y": 768
+       }
+      },
+      {
+       "fichier": "sprites/carte/robin-profil-2.png",
+       "boite": [
+        46,
+        31,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 6,
+        "x": 1024,
+        "y": 768
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/robin-profil-inverse-0.png",
+       "boite": [
+        46,
+        33,
+        82,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 6,
+        "x": 1152,
+        "y": 768
+       }
+      },
+      {
+       "fichier": "sprites/carte/robin-profil-inverse-1.png",
+       "boite": [
+        45,
+        31,
+        84,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 6,
+        "x": 1280,
+        "y": 768
+       }
+      },
+      {
+       "fichier": "sprites/carte/robin-profil-inverse-2.png",
+       "boite": [
+        42,
+        31,
+        82,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 6,
+        "x": 1408,
+        "y": 768
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/robin-pose-0.png",
+     "sprites/combat/robin-pose-1.png",
+     "sprites/combat/robin-pose-2.png"
+    ]
+   }
+  },
+  "mael": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 92,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/mael-face-0.png",
+       "boite": [
+        42,
+        36,
+        84,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 7,
+        "x": 0,
+        "y": 896
+       }
+      },
+      {
+       "fichier": "sprites/carte/mael-face-1.png",
+       "boite": [
+        42,
+        34,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 7,
+        "x": 128,
+        "y": 896
+       }
+      },
+      {
+       "fichier": "sprites/carte/mael-face-2.png",
+       "boite": [
+        42,
+        34,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 7,
+        "x": 256,
+        "y": 896
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/mael-dos-0.png",
+       "boite": [
+        44,
+        32,
+        85,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 7,
+        "x": 384,
+        "y": 896
+       }
+      },
+      {
+       "fichier": "sprites/carte/mael-dos-1.png",
+       "boite": [
+        40,
+        30,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 7,
+        "x": 512,
+        "y": 896
+       }
+      },
+      {
+       "fichier": "sprites/carte/mael-dos-2.png",
+       "boite": [
+        40,
+        30,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 7,
+        "x": 640,
+        "y": 896
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/mael-profil-0.png",
+       "boite": [
+        36,
+        33,
+        93,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 7,
+        "x": 768,
+        "y": 896
+       }
+      },
+      {
+       "fichier": "sprites/carte/mael-profil-1.png",
+       "boite": [
+        35,
+        31,
+        93,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 7,
+        "x": 896,
+        "y": 896
+       }
+      },
+      {
+       "fichier": "sprites/carte/mael-profil-2.png",
+       "boite": [
+        35,
+        31,
+        93,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 7,
+        "x": 1024,
+        "y": 896
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/mael-profil-inverse-0.png",
+       "boite": [
+        35,
+        33,
+        92,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 7,
+        "x": 1152,
+        "y": 896
+       }
+      },
+      {
+       "fichier": "sprites/carte/mael-profil-inverse-1.png",
+       "boite": [
+        35,
+        31,
+        93,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 7,
+        "x": 1280,
+        "y": 896
+       }
+      },
+      {
+       "fichier": "sprites/carte/mael-profil-inverse-2.png",
+       "boite": [
+        35,
+        31,
+        93,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 7,
+        "x": 1408,
+        "y": 896
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/mael-pose-0.png",
+     "sprites/combat/mael-pose-1.png",
+     "sprites/combat/mael-pose-2.png"
+    ]
+   }
+  },
+  "jf": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 94,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/jf-face-0.png",
+       "boite": [
+        34,
+        35,
+        94,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 8,
+        "x": 0,
+        "y": 1024
+       }
+      },
+      {
+       "fichier": "sprites/carte/jf-face-1.png",
+       "boite": [
+        32,
+        32,
+        96,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 8,
+        "x": 128,
+        "y": 1024
+       }
+      },
+      {
+       "fichier": "sprites/carte/jf-face-2.png",
+       "boite": [
+        32,
+        32,
+        95,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 8,
+        "x": 256,
+        "y": 1024
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/jf-dos-0.png",
+       "boite": [
+        32,
+        34,
+        96,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 8,
+        "x": 384,
+        "y": 1024
+       }
+      },
+      {
+       "fichier": "sprites/carte/jf-dos-1.png",
+       "boite": [
+        32,
+        32,
+        97,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 8,
+        "x": 512,
+        "y": 1024
+       }
+      },
+      {
+       "fichier": "sprites/carte/jf-dos-2.png",
+       "boite": [
+        32,
+        32,
+        96,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 8,
+        "x": 640,
+        "y": 1024
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/jf-profil-0.png",
+       "boite": [
+        47,
+        33,
+        81,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 8,
+        "x": 768,
+        "y": 1024
+       }
+      },
+      {
+       "fichier": "sprites/carte/jf-profil-1.png",
+       "boite": [
+        39,
+        30,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 8,
+        "x": 896,
+        "y": 1024
+       }
+      },
+      {
+       "fichier": "sprites/carte/jf-profil-2.png",
+       "boite": [
+        37,
+        32,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 8,
+        "x": 1024,
+        "y": 1024
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/jf-profil-inverse-0.png",
+       "boite": [
+        47,
+        33,
+        81,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 8,
+        "x": 1152,
+        "y": 1024
+       }
+      },
+      {
+       "fichier": "sprites/carte/jf-profil-inverse-1.png",
+       "boite": [
+        41,
+        30,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 8,
+        "x": 1280,
+        "y": 1024
+       }
+      },
+      {
+       "fichier": "sprites/carte/jf-profil-inverse-2.png",
+       "boite": [
+        42,
+        32,
+        91,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 8,
+        "x": 1408,
+        "y": 1024
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/jf-pose-0.png",
+     "sprites/combat/jf-pose-1.png",
+     "sprites/combat/jf-pose-2.png"
+    ]
+   }
+  },
+  "marin": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 93,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/marin-face-0.png",
+       "boite": [
+        42,
+        35,
+        85,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 9,
+        "x": 0,
+        "y": 1152
+       }
+      },
+      {
+       "fichier": "sprites/carte/marin-face-1.png",
+       "boite": [
+        42,
+        33,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 9,
+        "x": 128,
+        "y": 1152
+       }
+      },
+      {
+       "fichier": "sprites/carte/marin-face-2.png",
+       "boite": [
+        41,
+        33,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 9,
+        "x": 256,
+        "y": 1152
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/marin-dos-0.png",
+       "boite": [
+        42,
+        32,
+        86,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 9,
+        "x": 384,
+        "y": 1152
+       }
+      },
+      {
+       "fichier": "sprites/carte/marin-dos-1.png",
+       "boite": [
+        40,
+        30,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 9,
+        "x": 512,
+        "y": 1152
+       }
+      },
+      {
+       "fichier": "sprites/carte/marin-dos-2.png",
+       "boite": [
+        41,
+        30,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 9,
+        "x": 640,
+        "y": 1152
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/marin-profil-0.png",
+       "boite": [
+        42,
+        33,
+        85,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 9,
+        "x": 768,
+        "y": 1152
+       }
+      },
+      {
+       "fichier": "sprites/carte/marin-profil-1.png",
+       "boite": [
+        42,
+        31,
+        85,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 9,
+        "x": 896,
+        "y": 1152
+       }
+      },
+      {
+       "fichier": "sprites/carte/marin-profil-2.png",
+       "boite": [
+        42,
+        31,
+        85,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 9,
+        "x": 1024,
+        "y": 1152
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/marin-profil-inverse-0.png",
+       "boite": [
+        43,
+        33,
+        86,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 9,
+        "x": 1152,
+        "y": 1152
+       }
+      },
+      {
+       "fichier": "sprites/carte/marin-profil-inverse-1.png",
+       "boite": [
+        43,
+        31,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 9,
+        "x": 1280,
+        "y": 1152
+       }
+      },
+      {
+       "fichier": "sprites/carte/marin-profil-inverse-2.png",
+       "boite": [
+        43,
+        31,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 9,
+        "x": 1408,
+        "y": 1152
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/marin-pose-0.png",
+     "sprites/combat/marin-pose-1.png",
+     "sprites/combat/marin-pose-2.png"
+    ]
+   }
+  },
+  "giulia": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 89,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/giulia-face-0.png",
+       "boite": [
+        42,
+        39,
+        84,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 10,
+        "x": 0,
+        "y": 1280
+       }
+      },
+      {
+       "fichier": "sprites/carte/giulia-face-1.png",
+       "boite": [
+        42,
+        37,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 10,
+        "x": 128,
+        "y": 1280
+       }
+      },
+      {
+       "fichier": "sprites/carte/giulia-face-2.png",
+       "boite": [
+        41,
+        37,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 10,
+        "x": 256,
+        "y": 1280
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/giulia-dos-0.png",
+       "boite": [
+        44,
+        36,
+        86,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 10,
+        "x": 384,
+        "y": 1280
+       }
+      },
+      {
+       "fichier": "sprites/carte/giulia-dos-1.png",
+       "boite": [
+        40,
+        34,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 10,
+        "x": 512,
+        "y": 1280
+       }
+      },
+      {
+       "fichier": "sprites/carte/giulia-dos-2.png",
+       "boite": [
+        39,
+        34,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 10,
+        "x": 640,
+        "y": 1280
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/giulia-profil-0.png",
+       "boite": [
+        44,
+        36,
+        83,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 10,
+        "x": 768,
+        "y": 1280
+       }
+      },
+      {
+       "fichier": "sprites/carte/giulia-profil-1.png",
+       "boite": [
+        39,
+        35,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 10,
+        "x": 896,
+        "y": 1280
+       }
+      },
+      {
+       "fichier": "sprites/carte/giulia-profil-2.png",
+       "boite": [
+        41,
+        35,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 10,
+        "x": 1024,
+        "y": 1280
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/giulia-profil-inverse-0.png",
+       "boite": [
+        45,
+        36,
+        84,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 10,
+        "x": 1152,
+        "y": 1280
+       }
+      },
+      {
+       "fichier": "sprites/carte/giulia-profil-inverse-1.png",
+       "boite": [
+        41,
+        35,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 10,
+        "x": 1280,
+        "y": 1280
+       }
+      },
+      {
+       "fichier": "sprites/carte/giulia-profil-inverse-2.png",
+       "boite": [
+        41,
+        35,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 10,
+        "x": 1408,
+        "y": 1280
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/giulia-pose-0.png",
+     "sprites/combat/giulia-pose-1.png",
+     "sprites/combat/giulia-pose-2.png"
+    ]
+   }
+  },
+  "djouher": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 90,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/djouher-face-0.png",
+       "boite": [
+        38,
+        38,
+        89,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 11,
+        "x": 0,
+        "y": 1408
+       }
+      },
+      {
+       "fichier": "sprites/carte/djouher-face-1.png",
+       "boite": [
+        38,
+        36,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 11,
+        "x": 128,
+        "y": 1408
+       }
+      },
+      {
+       "fichier": "sprites/carte/djouher-face-2.png",
+       "boite": [
+        36,
+        36,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 11,
+        "x": 256,
+        "y": 1408
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/djouher-dos-0.png",
+       "boite": [
+        38,
+        36,
+        89,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 11,
+        "x": 384,
+        "y": 1408
+       }
+      },
+      {
+       "fichier": "sprites/carte/djouher-dos-1.png",
+       "boite": [
+        38,
+        34,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 11,
+        "x": 512,
+        "y": 1408
+       }
+      },
+      {
+       "fichier": "sprites/carte/djouher-dos-2.png",
+       "boite": [
+        36,
+        34,
+        91,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 11,
+        "x": 640,
+        "y": 1408
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/djouher-profil-0.png",
+       "boite": [
+        40,
+        36,
+        89,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 11,
+        "x": 768,
+        "y": 1408
+       }
+      },
+      {
+       "fichier": "sprites/carte/djouher-profil-1.png",
+       "boite": [
+        40,
+        34,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 11,
+        "x": 896,
+        "y": 1408
+       }
+      },
+      {
+       "fichier": "sprites/carte/djouher-profil-2.png",
+       "boite": [
+        40,
+        34,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 11,
+        "x": 1024,
+        "y": 1408
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/djouher-profil-inverse-0.png",
+       "boite": [
+        39,
+        36,
+        88,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 11,
+        "x": 1152,
+        "y": 1408
+       }
+      },
+      {
+       "fichier": "sprites/carte/djouher-profil-inverse-1.png",
+       "boite": [
+        39,
+        34,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 11,
+        "x": 1280,
+        "y": 1408
+       }
+      },
+      {
+       "fichier": "sprites/carte/djouher-profil-inverse-2.png",
+       "boite": [
+        39,
+        34,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 11,
+        "x": 1408,
+        "y": 1408
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/djouher-pose-0.png",
+     "sprites/combat/djouher-pose-1.png",
+     "sprites/combat/djouher-pose-2.png"
+    ]
+   }
+  },
+  "solene": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 92,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/solene-face-0.png",
+       "boite": [
+        40,
+        36,
+        87,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 12,
+        "x": 0,
+        "y": 1536
+       }
+      },
+      {
+       "fichier": "sprites/carte/solene-face-1.png",
+       "boite": [
+        41,
+        34,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 12,
+        "x": 128,
+        "y": 1536
+       }
+      },
+      {
+       "fichier": "sprites/carte/solene-face-2.png",
+       "boite": [
+        40,
+        34,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 12,
+        "x": 256,
+        "y": 1536
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/solene-dos-0.png",
+       "boite": [
+        40,
+        38,
+        87,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 12,
+        "x": 384,
+        "y": 1536
+       }
+      },
+      {
+       "fichier": "sprites/carte/solene-dos-1.png",
+       "boite": [
+        41,
+        36,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 12,
+        "x": 512,
+        "y": 1536
+       }
+      },
+      {
+       "fichier": "sprites/carte/solene-dos-2.png",
+       "boite": [
+        40,
+        36,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 12,
+        "x": 640,
+        "y": 1536
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/solene-profil-0.png",
+       "boite": [
+        42,
+        36,
+        85,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 12,
+        "x": 768,
+        "y": 1536
+       }
+      },
+      {
+       "fichier": "sprites/carte/solene-profil-1.png",
+       "boite": [
+        42,
+        34,
+        85,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 12,
+        "x": 896,
+        "y": 1536
+       }
+      },
+      {
+       "fichier": "sprites/carte/solene-profil-2.png",
+       "boite": [
+        43,
+        34,
+        85,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 12,
+        "x": 1024,
+        "y": 1536
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/solene-profil-inverse-0.png",
+       "boite": [
+        43,
+        36,
+        86,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 12,
+        "x": 1152,
+        "y": 1536
+       }
+      },
+      {
+       "fichier": "sprites/carte/solene-profil-inverse-1.png",
+       "boite": [
+        43,
+        34,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 12,
+        "x": 1280,
+        "y": 1536
+       }
+      },
+      {
+       "fichier": "sprites/carte/solene-profil-inverse-2.png",
+       "boite": [
+        43,
+        34,
+        85,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 12,
+        "x": 1408,
+        "y": 1536
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/solene-pose-0.png",
+     "sprites/combat/solene-pose-1.png",
+     "sprites/combat/solene-pose-2.png"
+    ]
+   }
+  },
+  "louise": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 92,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/louise-face-0.png",
+       "boite": [
+        42,
+        36,
+        87,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 13,
+        "x": 0,
+        "y": 1664
+       }
+      },
+      {
+       "fichier": "sprites/carte/louise-face-1.png",
+       "boite": [
+        42,
+        34,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 13,
+        "x": 128,
+        "y": 1664
+       }
+      },
+      {
+       "fichier": "sprites/carte/louise-face-2.png",
+       "boite": [
+        42,
+        34,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 13,
+        "x": 256,
+        "y": 1664
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/louise-dos-0.png",
+       "boite": [
+        42,
+        36,
+        85,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 13,
+        "x": 384,
+        "y": 1664
+       }
+      },
+      {
+       "fichier": "sprites/carte/louise-dos-1.png",
+       "boite": [
+        40,
+        34,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 13,
+        "x": 512,
+        "y": 1664
+       }
+      },
+      {
+       "fichier": "sprites/carte/louise-dos-2.png",
+       "boite": [
+        40,
+        34,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 13,
+        "x": 640,
+        "y": 1664
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/louise-profil-0.png",
+       "boite": [
+        44,
+        37,
+        83,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 13,
+        "x": 768,
+        "y": 1664
+       }
+      },
+      {
+       "fichier": "sprites/carte/louise-profil-1.png",
+       "boite": [
+        44,
+        35,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 13,
+        "x": 896,
+        "y": 1664
+       }
+      },
+      {
+       "fichier": "sprites/carte/louise-profil-2.png",
+       "boite": [
+        44,
+        35,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 13,
+        "x": 1024,
+        "y": 1664
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/louise-profil-inverse-0.png",
+       "boite": [
+        45,
+        37,
+        84,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 13,
+        "x": 1152,
+        "y": 1664
+       }
+      },
+      {
+       "fichier": "sprites/carte/louise-profil-inverse-1.png",
+       "boite": [
+        40,
+        35,
+        84,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 13,
+        "x": 1280,
+        "y": 1664
+       }
+      },
+      {
+       "fichier": "sprites/carte/louise-profil-inverse-2.png",
+       "boite": [
+        40,
+        35,
+        84,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 13,
+        "x": 1408,
+        "y": 1664
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/louise-pose-0.png",
+     "sprites/combat/louise-pose-1.png",
+     "sprites/combat/louise-pose-2.png"
+    ]
+   }
+  },
+  "mere-noel": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 88,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/mere-noel-face-0.png",
+       "boite": [
+        40,
+        40,
+        88,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 14,
+        "x": 0,
+        "y": 1792
+       }
+      },
+      {
+       "fichier": "sprites/carte/mere-noel-face-1.png",
+       "boite": [
+        38,
+        38,
+        90,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 14,
+        "x": 128,
+        "y": 1792
+       }
+      },
+      {
+       "fichier": "sprites/carte/mere-noel-face-2.png",
+       "boite": [
+        38,
+        38,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 14,
+        "x": 256,
+        "y": 1792
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/mere-noel-dos-0.png",
+       "boite": [
+        40,
+        42,
+        89,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 14,
+        "x": 384,
+        "y": 1792
+       }
+      },
+      {
+       "fichier": "sprites/carte/mere-noel-dos-1.png",
+       "boite": [
+        38,
+        40,
+        90,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 14,
+        "x": 512,
+        "y": 1792
+       }
+      },
+      {
+       "fichier": "sprites/carte/mere-noel-dos-2.png",
+       "boite": [
+        38,
+        40,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 14,
+        "x": 640,
+        "y": 1792
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/mere-noel-profil-0.png",
+       "boite": [
+        44,
+        42,
+        87,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 14,
+        "x": 768,
+        "y": 1792
+       }
+      },
+      {
+       "fichier": "sprites/carte/mere-noel-profil-1.png",
+       "boite": [
+        42,
+        40,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 14,
+        "x": 896,
+        "y": 1792
+       }
+      },
+      {
+       "fichier": "sprites/carte/mere-noel-profil-2.png",
+       "boite": [
+        43,
+        40,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 14,
+        "x": 1024,
+        "y": 1792
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/mere-noel-profil-inverse-0.png",
+       "boite": [
+        41,
+        42,
+        84,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 14,
+        "x": 1152,
+        "y": 1792
+       }
+      },
+      {
+       "fichier": "sprites/carte/mere-noel-profil-inverse-1.png",
+       "boite": [
+        42,
+        40,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 14,
+        "x": 1280,
+        "y": 1792
+       }
+      },
+      {
+       "fichier": "sprites/carte/mere-noel-profil-inverse-2.png",
+       "boite": [
+        42,
+        40,
+        85,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 14,
+        "x": 1408,
+        "y": 1792
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/mere-noel-pose-0.png",
+     "sprites/combat/mere-noel-pose-1.png",
+     "sprites/combat/mere-noel-pose-2.png"
+    ]
+   }
+  },
+  "jezabel": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 53,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/jezabel-face-0.png",
+       "boite": [
+        48,
+        75,
+        81,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 15,
+        "x": 0,
+        "y": 1920
+       }
+      },
+      {
+       "fichier": "sprites/carte/jezabel-face-1.png",
+       "boite": [
+        48,
+        74,
+        80,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 15,
+        "x": 128,
+        "y": 1920
+       }
+      },
+      {
+       "fichier": "sprites/carte/jezabel-face-2.png",
+       "boite": [
+        48,
+        73,
+        81,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 15,
+        "x": 256,
+        "y": 1920
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/jezabel-dos-0.png",
+       "boite": [
+        46,
+        74,
+        81,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 15,
+        "x": 384,
+        "y": 1920
+       }
+      },
+      {
+       "fichier": "sprites/carte/jezabel-dos-1.png",
+       "boite": [
+        46,
+        72,
+        81,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 15,
+        "x": 512,
+        "y": 1920
+       }
+      },
+      {
+       "fichier": "sprites/carte/jezabel-dos-2.png",
+       "boite": [
+        46,
+        72,
+        81,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 15,
+        "x": 640,
+        "y": 1920
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/jezabel-profil-0.png",
+       "boite": [
+        48,
+        74,
+        77,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 15,
+        "x": 768,
+        "y": 1920
+       }
+      },
+      {
+       "fichier": "sprites/carte/jezabel-profil-1.png",
+       "boite": [
+        48,
+        72,
+        77,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 15,
+        "x": 896,
+        "y": 1920
+       }
+      },
+      {
+       "fichier": "sprites/carte/jezabel-profil-2.png",
+       "boite": [
+        48,
+        72,
+        77,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 15,
+        "x": 1024,
+        "y": 1920
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/jezabel-profil-inverse-0.png",
+       "boite": [
+        51,
+        74,
+        80,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 15,
+        "x": 1152,
+        "y": 1920
+       }
+      },
+      {
+       "fichier": "sprites/carte/jezabel-profil-inverse-1.png",
+       "boite": [
+        51,
+        72,
+        80,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 15,
+        "x": 1280,
+        "y": 1920
+       }
+      },
+      {
+       "fichier": "sprites/carte/jezabel-profil-inverse-2.png",
+       "boite": [
+        51,
+        72,
+        80,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 15,
+        "x": 1408,
+        "y": 1920
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/jezabel-pose-0.png",
+     "sprites/combat/jezabel-pose-1.png",
+     "sprites/combat/jezabel-pose-2.png"
+    ]
+   }
+  },
+  "satan": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 102,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/satan-face-0.png",
+       "boite": [
+        41,
+        26,
+        100,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 16,
+        "x": 0,
+        "y": 2048
+       }
+      },
+      {
+       "fichier": "sprites/carte/satan-face-1.png",
+       "boite": [
+        40,
+        24,
+        100,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 16,
+        "x": 128,
+        "y": 2048
+       }
+      },
+      {
+       "fichier": "sprites/carte/satan-face-2.png",
+       "boite": [
+        28,
+        24,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 16,
+        "x": 256,
+        "y": 2048
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/satan-dos-0.png",
+       "boite": [
+        41,
+        24,
+        100,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 16,
+        "x": 384,
+        "y": 2048
+       }
+      },
+      {
+       "fichier": "sprites/carte/satan-dos-1.png",
+       "boite": [
+        29,
+        22,
+        90,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 16,
+        "x": 512,
+        "y": 2048
+       }
+      },
+      {
+       "fichier": "sprites/carte/satan-dos-2.png",
+       "boite": [
+        27,
+        22,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 16,
+        "x": 640,
+        "y": 2048
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/satan-profil-0.png",
+       "boite": [
+        29,
+        24,
+        84,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 16,
+        "x": 768,
+        "y": 2048
+       }
+      },
+      {
+       "fichier": "sprites/carte/satan-profil-1.png",
+       "boite": [
+        25,
+        22,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 16,
+        "x": 896,
+        "y": 2048
+       }
+      },
+      {
+       "fichier": "sprites/carte/satan-profil-2.png",
+       "boite": [
+        27,
+        22,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 16,
+        "x": 1024,
+        "y": 2048
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/satan-profil-inverse-0.png",
+       "boite": [
+        44,
+        24,
+        99,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 16,
+        "x": 1152,
+        "y": 2048
+       }
+      },
+      {
+       "fichier": "sprites/carte/satan-profil-inverse-1.png",
+       "boite": [
+        42,
+        22,
+        103,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 16,
+        "x": 1280,
+        "y": 2048
+       }
+      },
+      {
+       "fichier": "sprites/carte/satan-profil-inverse-2.png",
+       "boite": [
+        42,
+        22,
+        101,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 16,
+        "x": 1408,
+        "y": 2048
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/satan-pose-0.png",
+     "sprites/combat/satan-pose-1.png",
+     "sprites/combat/satan-pose-2.png"
+    ]
+   },
+   "dos_combat": {
+    "toile": [
+     160,
+     160
+    ],
+    "fichier": "sprites/dos/satan.png"
+   }
+  },
+  "zbouik": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 108,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/zbouik-face-0.png",
+       "boite": [
+        34,
+        20,
+        88,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 17,
+        "x": 0,
+        "y": 2176
+       }
+      },
+      {
+       "fichier": "sprites/carte/zbouik-face-1.png",
+       "boite": [
+        36,
+        18,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 17,
+        "x": 128,
+        "y": 2176
+       }
+      },
+      {
+       "fichier": "sprites/carte/zbouik-face-2.png",
+       "boite": [
+        36,
+        19,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 17,
+        "x": 256,
+        "y": 2176
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/zbouik-dos-0.png",
+       "boite": [
+        37,
+        15,
+        91,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 17,
+        "x": 384,
+        "y": 2176
+       }
+      },
+      {
+       "fichier": "sprites/carte/zbouik-dos-1.png",
+       "boite": [
+        40,
+        13,
+        94,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 17,
+        "x": 512,
+        "y": 2176
+       }
+      },
+      {
+       "fichier": "sprites/carte/zbouik-dos-2.png",
+       "boite": [
+        37,
+        13,
+        91,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 17,
+        "x": 640,
+        "y": 2176
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/zbouik-profil-0.png",
+       "boite": [
+        43,
+        14,
+        85,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 17,
+        "x": 768,
+        "y": 2176
+       }
+      },
+      {
+       "fichier": "sprites/carte/zbouik-profil-1.png",
+       "boite": [
+        38,
+        12,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 17,
+        "x": 896,
+        "y": 2176
+       }
+      },
+      {
+       "fichier": "sprites/carte/zbouik-profil-2.png",
+       "boite": [
+        40,
+        12,
+        89,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 17,
+        "x": 1024,
+        "y": 2176
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/zbouik-profil-inverse-0.png",
+       "boite": [
+        43,
+        14,
+        85,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 17,
+        "x": 1152,
+        "y": 2176
+       }
+      },
+      {
+       "fichier": "sprites/carte/zbouik-profil-inverse-1.png",
+       "boite": [
+        39,
+        12,
+        90,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 17,
+        "x": 1280,
+        "y": 2176
+       }
+      },
+      {
+       "fichier": "sprites/carte/zbouik-profil-inverse-2.png",
+       "boite": [
+        39,
+        12,
+        88,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 17,
+        "x": 1408,
+        "y": 2176
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/zbouik-pose-0.png",
+     "sprites/combat/zbouik-pose-1.png",
+     "sprites/combat/zbouik-pose-2.png"
+    ]
+   },
+   "dos_combat": {
+    "toile": [
+     160,
+     160
+    ],
+    "fichier": "sprites/dos/zbouik.png"
+   }
+  },
+  "rudolph": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 71,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/rudolph-face-0.png",
+       "boite": [
+        42,
+        57,
+        86,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 18,
+        "x": 0,
+        "y": 2304
+       }
+      },
+      {
+       "fichier": "sprites/carte/rudolph-face-1.png",
+       "boite": [
+        42,
+        55,
+        87,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 18,
+        "x": 128,
+        "y": 2304
+       }
+      },
+      {
+       "fichier": "sprites/carte/rudolph-face-2.png",
+       "boite": [
+        42,
+        55,
+        86,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 18,
+        "x": 256,
+        "y": 2304
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/rudolph-dos-0.png",
+       "boite": [
+        43,
+        56,
+        85,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 18,
+        "x": 384,
+        "y": 2304
+       }
+      },
+      {
+       "fichier": "sprites/carte/rudolph-dos-1.png",
+       "boite": [
+        43,
+        54,
+        85,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 18,
+        "x": 512,
+        "y": 2304
+       }
+      },
+      {
+       "fichier": "sprites/carte/rudolph-dos-2.png",
+       "boite": [
+        43,
+        54,
+        85,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 18,
+        "x": 640,
+        "y": 2304
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/rudolph-profil-0.png",
+       "boite": [
+        29,
+        56,
+        80,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 18,
+        "x": 768,
+        "y": 2304
+       }
+      },
+      {
+       "fichier": "sprites/carte/rudolph-profil-1.png",
+       "boite": [
+        28,
+        54,
+        80,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 18,
+        "x": 896,
+        "y": 2304
+       }
+      },
+      {
+       "fichier": "sprites/carte/rudolph-profil-2.png",
+       "boite": [
+        29,
+        54,
+        80,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 18,
+        "x": 1024,
+        "y": 2304
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/rudolph-profil-inverse-0.png",
+       "boite": [
+        48,
+        56,
+        99,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 18,
+        "x": 1152,
+        "y": 2304
+       }
+      },
+      {
+       "fichier": "sprites/carte/rudolph-profil-inverse-1.png",
+       "boite": [
+        48,
+        54,
+        100,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 18,
+        "x": 1280,
+        "y": 2304
+       }
+      },
+      {
+       "fichier": "sprites/carte/rudolph-profil-inverse-2.png",
+       "boite": [
+        48,
+        54,
+        99,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 18,
+        "x": 1408,
+        "y": 2304
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/rudolph-pose-0.png",
+     "sprites/combat/rudolph-pose-1.png",
+     "sprites/combat/rudolph-pose-2.png"
+    ]
+   },
+   "dos_combat": {
+    "toile": [
+     160,
+     160
+    ],
+    "fichier": "sprites/dos/rudolph.png"
+   }
+  },
+  "sam": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 39,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/sam-face-0.png",
+       "boite": [
+        53,
+        89,
+        75,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 19,
+        "x": 0,
+        "y": 2432
+       }
+      },
+      {
+       "fichier": "sprites/carte/sam-face-1.png",
+       "boite": [
+        53,
+        87,
+        75,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 19,
+        "x": 128,
+        "y": 2432
+       }
+      },
+      {
+       "fichier": "sprites/carte/sam-face-2.png",
+       "boite": [
+        53,
+        87,
+        75,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 19,
+        "x": 256,
+        "y": 2432
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/sam-dos-0.png",
+       "boite": [
+        52,
+        88,
+        76,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 19,
+        "x": 384,
+        "y": 2432
+       }
+      },
+      {
+       "fichier": "sprites/carte/sam-dos-1.png",
+       "boite": [
+        52,
+        86,
+        76,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 19,
+        "x": 512,
+        "y": 2432
+       }
+      },
+      {
+       "fichier": "sprites/carte/sam-dos-2.png",
+       "boite": [
+        52,
+        86,
+        76,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 19,
+        "x": 640,
+        "y": 2432
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/sam-profil-0.png",
+       "boite": [
+        54,
+        92,
+        83,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 19,
+        "x": 768,
+        "y": 2432
+       }
+      },
+      {
+       "fichier": "sprites/carte/sam-profil-1.png",
+       "boite": [
+        54,
+        90,
+        84,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 19,
+        "x": 896,
+        "y": 2432
+       }
+      },
+      {
+       "fichier": "sprites/carte/sam-profil-2.png",
+       "boite": [
+        54,
+        90,
+        83,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 19,
+        "x": 1024,
+        "y": 2432
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/sam-profil-inverse-0.png",
+       "boite": [
+        45,
+        92,
+        74,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 19,
+        "x": 1152,
+        "y": 2432
+       }
+      },
+      {
+       "fichier": "sprites/carte/sam-profil-inverse-1.png",
+       "boite": [
+        44,
+        90,
+        74,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 19,
+        "x": 1280,
+        "y": 2432
+       }
+      },
+      {
+       "fichier": "sprites/carte/sam-profil-inverse-2.png",
+       "boite": [
+        45,
+        90,
+        74,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 19,
+        "x": 1408,
+        "y": 2432
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/sam-pose-0.png",
+     "sprites/combat/sam-pose-1.png",
+     "sprites/combat/sam-pose-2.png"
+    ]
+   },
+   "dos_combat": {
+    "toile": [
+     160,
+     160
+    ],
+    "fichier": "sprites/dos/sam.png"
+   }
+  },
+  "muun": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 35,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/muun-face-0.png",
+       "boite": [
+        55,
+        93,
+        78,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 20,
+        "x": 0,
+        "y": 2560
+       }
+      },
+      {
+       "fichier": "sprites/carte/muun-face-1.png",
+       "boite": [
+        54,
+        91,
+        75,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 20,
+        "x": 128,
+        "y": 2560
+       }
+      },
+      {
+       "fichier": "sprites/carte/muun-face-2.png",
+       "boite": [
+        52,
+        91,
+        76,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 20,
+        "x": 256,
+        "y": 2560
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/muun-dos-0.png",
+       "boite": [
+        55,
+        92,
+        76,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 20,
+        "x": 384,
+        "y": 2560
+       }
+      },
+      {
+       "fichier": "sprites/carte/muun-dos-1.png",
+       "boite": [
+        55,
+        90,
+        76,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 20,
+        "x": 512,
+        "y": 2560
+       }
+      },
+      {
+       "fichier": "sprites/carte/muun-dos-2.png",
+       "boite": [
+        55,
+        90,
+        77,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 20,
+        "x": 640,
+        "y": 2560
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/muun-profil-0.png",
+       "boite": [
+        50,
+        92,
+        79,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 20,
+        "x": 768,
+        "y": 2560
+       }
+      },
+      {
+       "fichier": "sprites/carte/muun-profil-1.png",
+       "boite": [
+        50,
+        90,
+        79,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 20,
+        "x": 896,
+        "y": 2560
+       }
+      },
+      {
+       "fichier": "sprites/carte/muun-profil-2.png",
+       "boite": [
+        49,
+        90,
+        78,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 20,
+        "x": 1024,
+        "y": 2560
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/muun-profil-inverse-0.png",
+       "boite": [
+        49,
+        92,
+        78,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 20,
+        "x": 1152,
+        "y": 2560
+       }
+      },
+      {
+       "fichier": "sprites/carte/muun-profil-inverse-1.png",
+       "boite": [
+        49,
+        90,
+        78,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 20,
+        "x": 1280,
+        "y": 2560
+       }
+      },
+      {
+       "fichier": "sprites/carte/muun-profil-inverse-2.png",
+       "boite": [
+        50,
+        90,
+        79,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 20,
+        "x": 1408,
+        "y": 2560
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/muun-pose-0.png",
+     "sprites/combat/muun-pose-1.png",
+     "sprites/combat/muun-pose-2.png"
+    ]
+   },
+   "dos_combat": {
+    "toile": [
+     160,
+     160
+    ],
+    "fichier": "sprites/dos/muun.png"
+   }
+  },
+  "arya": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 34,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/arya-face-0.png",
+       "boite": [
+        48,
+        94,
+        77,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 21,
+        "x": 0,
+        "y": 2688
+       }
+      },
+      {
+       "fichier": "sprites/carte/arya-face-1.png",
+       "boite": [
+        48,
+        92,
+        76,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 21,
+        "x": 128,
+        "y": 2688
+       }
+      },
+      {
+       "fichier": "sprites/carte/arya-face-2.png",
+       "boite": [
+        47,
+        92,
+        76,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 21,
+        "x": 256,
+        "y": 2688
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/arya-dos-0.png",
+       "boite": [
+        52,
+        93,
+        77,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 21,
+        "x": 384,
+        "y": 2688
+       }
+      },
+      {
+       "fichier": "sprites/carte/arya-dos-1.png",
+       "boite": [
+        52,
+        90,
+        77,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 21,
+        "x": 512,
+        "y": 2688
+       }
+      },
+      {
+       "fichier": "sprites/carte/arya-dos-2.png",
+       "boite": [
+        51,
+        90,
+        76,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 21,
+        "x": 640,
+        "y": 2688
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/arya-profil-0.png",
+       "boite": [
+        50,
+        99,
+        81,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 21,
+        "x": 768,
+        "y": 2688
+       }
+      },
+      {
+       "fichier": "sprites/carte/arya-profil-1.png",
+       "boite": [
+        50,
+        96,
+        82,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 21,
+        "x": 896,
+        "y": 2688
+       }
+      },
+      {
+       "fichier": "sprites/carte/arya-profil-2.png",
+       "boite": [
+        50,
+        96,
+        82,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 21,
+        "x": 1024,
+        "y": 2688
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/arya-profil-inverse-0.png",
+       "boite": [
+        47,
+        99,
+        78,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 21,
+        "x": 1152,
+        "y": 2688
+       }
+      },
+      {
+       "fichier": "sprites/carte/arya-profil-inverse-1.png",
+       "boite": [
+        46,
+        96,
+        78,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 21,
+        "x": 1280,
+        "y": 2688
+       }
+      },
+      {
+       "fichier": "sprites/carte/arya-profil-inverse-2.png",
+       "boite": [
+        46,
+        96,
+        78,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 21,
+        "x": 1408,
+        "y": 2688
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/arya-pose-0.png",
+     "sprites/combat/arya-pose-1.png",
+     "sprites/combat/arya-pose-2.png"
+    ]
+   },
+   "dos_combat": {
+    "toile": [
+     160,
+     160
+    ],
+    "fichier": "sprites/dos/arya.png"
+   }
+  },
+  "chastor": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 35,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/chastor-face-0.png",
+       "boite": [
+        53,
+        93,
+        75,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 22,
+        "x": 0,
+        "y": 2816
+       }
+      },
+      {
+       "fichier": "sprites/carte/chastor-face-1.png",
+       "boite": [
+        53,
+        91,
+        75,
+        126
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 22,
+        "x": 128,
+        "y": 2816
+       }
+      },
+      {
+       "fichier": "sprites/carte/chastor-face-2.png",
+       "boite": [
+        52,
+        91,
+        76,
+        126
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 22,
+        "x": 256,
+        "y": 2816
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/chastor-dos-0.png",
+       "boite": [
+        55,
+        92,
+        73,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 22,
+        "x": 384,
+        "y": 2816
+       }
+      },
+      {
+       "fichier": "sprites/carte/chastor-dos-1.png",
+       "boite": [
+        54,
+        90,
+        73,
+        126
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 22,
+        "x": 512,
+        "y": 2816
+       }
+      },
+      {
+       "fichier": "sprites/carte/chastor-dos-2.png",
+       "boite": [
+        56,
+        90,
+        76,
+        126
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 22,
+        "x": 640,
+        "y": 2816
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/chastor-profil-0.png",
+       "boite": [
+        50,
+        99,
+        78,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 22,
+        "x": 768,
+        "y": 2816
+       }
+      },
+      {
+       "fichier": "sprites/carte/chastor-profil-1.png",
+       "boite": [
+        50,
+        97,
+        78,
+        126
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 22,
+        "x": 896,
+        "y": 2816
+       }
+      },
+      {
+       "fichier": "sprites/carte/chastor-profil-2.png",
+       "boite": [
+        50,
+        97,
+        78,
+        126
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 22,
+        "x": 1024,
+        "y": 2816
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/chastor-profil-inverse-0.png",
+       "boite": [
+        50,
+        99,
+        78,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 22,
+        "x": 1152,
+        "y": 2816
+       }
+      },
+      {
+       "fichier": "sprites/carte/chastor-profil-inverse-1.png",
+       "boite": [
+        50,
+        97,
+        78,
+        126
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 22,
+        "x": 1280,
+        "y": 2816
+       }
+      },
+      {
+       "fichier": "sprites/carte/chastor-profil-inverse-2.png",
+       "boite": [
+        50,
+        97,
+        78,
+        126
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 22,
+        "x": 1408,
+        "y": 2816
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/chastor-pose-0.png",
+     "sprites/combat/chastor-pose-1.png",
+     "sprites/combat/chastor-pose-2.png"
+    ]
+   },
+   "dos_combat": {
+    "toile": [
+     160,
+     160
+    ],
+    "fichier": "sprites/dos/chastor.png"
+   }
+  },
+  "yannino": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 60,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/yannino-face-0.png",
+       "boite": [
+        42,
+        68,
+        86,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 23,
+        "x": 0,
+        "y": 2944
+       }
+      },
+      {
+       "fichier": "sprites/carte/yannino-face-1.png",
+       "boite": [
+        42,
+        68,
+        86,
+        128
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 23,
+        "x": 128,
+        "y": 2944
+       }
+      },
+      {
+       "fichier": "sprites/carte/yannino-face-2.png",
+       "boite": [
+        42,
+        68,
+        86,
+        128
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 23,
+        "x": 256,
+        "y": 2944
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/yannino-dos-0.png",
+       "boite": [
+        42,
+        68,
+        86,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 23,
+        "x": 384,
+        "y": 2944
+       }
+      },
+      {
+       "fichier": "sprites/carte/yannino-dos-1.png",
+       "boite": [
+        42,
+        68,
+        86,
+        128
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 23,
+        "x": 512,
+        "y": 2944
+       }
+      },
+      {
+       "fichier": "sprites/carte/yannino-dos-2.png",
+       "boite": [
+        42,
+        68,
+        86,
+        128
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 23,
+        "x": 640,
+        "y": 2944
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/yannino-profil-0.png",
+       "boite": [
+        42,
+        68,
+        86,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 23,
+        "x": 768,
+        "y": 2944
+       }
+      },
+      {
+       "fichier": "sprites/carte/yannino-profil-1.png",
+       "boite": [
+        42,
+        68,
+        86,
+        128
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 23,
+        "x": 896,
+        "y": 2944
+       }
+      },
+      {
+       "fichier": "sprites/carte/yannino-profil-2.png",
+       "boite": [
+        42,
+        68,
+        86,
+        128
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 23,
+        "x": 1024,
+        "y": 2944
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/yannino-profil-inverse-0.png",
+       "boite": [
+        42,
+        68,
+        86,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 23,
+        "x": 1152,
+        "y": 2944
+       }
+      },
+      {
+       "fichier": "sprites/carte/yannino-profil-inverse-1.png",
+       "boite": [
+        42,
+        68,
+        86,
+        128
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 23,
+        "x": 1280,
+        "y": 2944
+       }
+      },
+      {
+       "fichier": "sprites/carte/yannino-profil-inverse-2.png",
+       "boite": [
+        42,
+        68,
+        86,
+        128
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 23,
+        "x": 1408,
+        "y": 2944
+       }
+      }
+     ]
+    }
+   },
+   "dos_combat": {
+    "toile": [
+     160,
+     160
+    ],
+    "fichier": "sprites/dos/yannino.png"
+   }
+  },
+  "praud": {
+   "carte": {
+    "toile": [
+     128,
+     128
+    ],
+    "hauteur": 92,
+    "vues": {
+     "face": [
+      {
+       "fichier": "sprites/carte/praud-face-0.png",
+       "boite": [
+        40,
+        36,
+        88,
+        128
+       ],
+       "atlas": {
+        "col": 0,
+        "ligne": 24,
+        "x": 0,
+        "y": 3072
+       }
+      },
+      {
+       "fichier": "sprites/carte/praud-face-1.png",
+       "boite": [
+        38,
+        36,
+        90,
+        128
+       ],
+       "atlas": {
+        "col": 1,
+        "ligne": 24,
+        "x": 128,
+        "y": 3072
+       }
+      },
+      {
+       "fichier": "sprites/carte/praud-face-2.png",
+       "boite": [
+        38,
+        36,
+        90,
+        128
+       ],
+       "atlas": {
+        "col": 2,
+        "ligne": 24,
+        "x": 256,
+        "y": 3072
+       }
+      }
+     ],
+     "dos": [
+      {
+       "fichier": "sprites/carte/praud-dos-0.png",
+       "boite": [
+        38,
+        34,
+        91,
+        128
+       ],
+       "atlas": {
+        "col": 3,
+        "ligne": 24,
+        "x": 384,
+        "y": 3072
+       }
+      },
+      {
+       "fichier": "sprites/carte/praud-dos-1.png",
+       "boite": [
+        38,
+        34,
+        90,
+        128
+       ],
+       "atlas": {
+        "col": 4,
+        "ligne": 24,
+        "x": 512,
+        "y": 3072
+       }
+      },
+      {
+       "fichier": "sprites/carte/praud-dos-2.png",
+       "boite": [
+        39,
+        34,
+        91,
+        128
+       ],
+       "atlas": {
+        "col": 5,
+        "ligne": 24,
+        "x": 640,
+        "y": 3072
+       }
+      }
+     ],
+     "profil": [
+      {
+       "fichier": "sprites/carte/praud-profil-0.png",
+       "boite": [
+        42,
+        35,
+        87,
+        128
+       ],
+       "atlas": {
+        "col": 6,
+        "ligne": 24,
+        "x": 768,
+        "y": 3072
+       }
+      },
+      {
+       "fichier": "sprites/carte/praud-profil-1.png",
+       "boite": [
+        42,
+        35,
+        87,
+        128
+       ],
+       "atlas": {
+        "col": 7,
+        "ligne": 24,
+        "x": 896,
+        "y": 3072
+       }
+      },
+      {
+       "fichier": "sprites/carte/praud-profil-2.png",
+       "boite": [
+        42,
+        35,
+        87,
+        128
+       ],
+       "atlas": {
+        "col": 8,
+        "ligne": 24,
+        "x": 1024,
+        "y": 3072
+       }
+      }
+     ],
+     "profil-inverse": [
+      {
+       "fichier": "sprites/carte/praud-profil-inverse-0.png",
+       "boite": [
+        42,
+        35,
+        87,
+        128
+       ],
+       "atlas": {
+        "col": 9,
+        "ligne": 24,
+        "x": 1152,
+        "y": 3072
+       }
+      },
+      {
+       "fichier": "sprites/carte/praud-profil-inverse-1.png",
+       "boite": [
+        42,
+        35,
+        87,
+        128
+       ],
+       "atlas": {
+        "col": 10,
+        "ligne": 24,
+        "x": 1280,
+        "y": 3072
+       }
+      },
+      {
+       "fichier": "sprites/carte/praud-profil-inverse-2.png",
+       "boite": [
+        42,
+        35,
+        87,
+        128
+       ],
+       "atlas": {
+        "col": 11,
+        "ligne": 24,
+        "x": 1408,
+        "y": 3072
+       }
+      }
+     ]
+    }
+   },
+   "poses": {
+    "toile": [
+     128,
+     128
+    ],
+    "fichiers": [
+     "sprites/combat/praud-pose-0.png",
+     "sprites/combat/praud-pose-0.png",
+     "sprites/combat/praud-pose-0.png"
+    ]
+   },
+   "note": "Pascal Praud, le présentateur de « L'heure des Praud » (ajouté le 12 novembre 2026, caméo). Image de télé : sprites/tele/praud-tele-0/1.png"
+  }
+ }
+}

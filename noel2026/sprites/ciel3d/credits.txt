@@ -1,0 +1,11 @@
+Modèles 3D de la bataille dans le ciel (jeu privé, 13 novembre 2026)
+Fournis par Awen (Sketchfab), allégés pour le jeu (textures 1024, maillages simplifiés) :
+- satan-demon.glb : « Realistic Devil Demon 3D Model - Game Ready », IdeaLK Models
+- jezabel-gobelin.glb : « Stylized Goblin Rigged », dartuchiwa (MEGA JÉZABEL)
+- sam-yorkshire.glb : « Yorkshire Terrier in a Red Bow »
+- diablotin-imp.glb : « Fat imp » ; diablotin-imp2.glb : « Hand painted imp »
+- caravane.glb : « Large Caravan », rhcreations
+- nuage.glb : « Cloud »
+Trouvés sur poly.pizza :
+- rudolph-cerf.glb : « Stag » par Quaternius, CC0
+- en secours si un fichier manque : satan-forme-finale.glb (« Goat Devil »), diablotin.glb (Quaternius), sam-chien.glb (madtrollstudio), jezabel-gnome.glb (Polygonal Mind)
